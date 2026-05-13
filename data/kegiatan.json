@@ -4,7 +4,7 @@
     "nama": "BERAKKKKKKK SEKEBONNNNN",
     "tanggal": "2026-03-17",
     "waktu_mulai": "08:00",
-    "waktu_selesai": "---",
+    "waktu_selesai": "",
     "lokasi": "DPKM",
     "kategori": "Pemerintahan",
     "status": "BERAKKKKKK",
@@ -13,104 +13,16 @@
 
   {
     "id": "keg-001",
-    "nama": "Musrenbang Distrik Waisai 2025",
-    "tanggal": "2025-03-15",
-    "waktu_mulai": "08:00",
-    "waktu_selesai": "16:00",
-    "lokasi": "Aula Kantor Distrik Waisai",
-    "kategori": "Pemerintahan",
-    "status": "selesai",
-    "keterangan": "Musyawarah Perencanaan Pembangunan tingkat distrik untuk menyusun rencana kerja tahunan."
-  },
-  {
-    "id": "keg-002",
-    "nama": "Vaksinasi Gratis Puskesmas Waisai",
-    "tanggal": "2025-04-10",
-    "waktu_mulai": "08:00",
-    "waktu_selesai": "14:00",
-    "lokasi": "Puskesmas Waisai",
-    "kategori": "Kesehatan",
+    "nama": "Badminton internal Waisai",
+    "tanggal": "2026-05-15",
+    "waktu_mulai": "20:00",
+    "waktu_selesai": "22:00",
+    "lokasi": "Gor Lembah UGM",
+    "kategori": "Olahraga Bersama",
     "status": "akan-datang",
-    "keterangan": "Program vaksinasi gratis bagi seluruh warga Distrik Waisai dan sekitarnya."
-  },
-  {
-    "id": "keg-003",
-    "nama": "Festival Pesisir Raja Ampat 2025",
-    "tanggal": "2025-04-20",
-    "waktu_mulai": "09:00",
-    "waktu_selesai": "21:00",
-    "lokasi": "Pelabuhan Waisai",
-    "kategori": "Kegiatan",
-    "status": "akan-datang",
-    "keterangan": "Festival budaya dan seni pesisir tahunan yang menampilkan kekayaan tradisi masyarakat Raja Ampat."
-  },
-  {
-    "id": "keg-004",
-    "nama": "Sosialisasi Peraturan Desa Terbaru",
-    "tanggal": "2025-03-28",
-    "waktu_mulai": "09:00",
-    "waktu_selesai": "12:00",
-    "lokasi": "Balai Kelurahan Waisai Kota",
-    "kategori": "Pemerintahan",
-    "status": "selesai",
-    "keterangan": "Sosialisasi peraturan desa terbaru kepada perangkat kelurahan dan tokoh masyarakat."
-  },
-  {
-    "id": "keg-005",
-    "nama": "Pelatihan Digitalisasi UMKM",
-    "tanggal": "2025-04-05",
-    "waktu_mulai": "08:30",
-    "waktu_selesai": "15:30",
-    "lokasi": "Aula Kantor Distrik Waisai",
-    "kategori": "Pendidikan",
-    "status": "akan-datang",
-    "keterangan": "Pelatihan pemanfaatan teknologi digital untuk pelaku UMKM di Distrik Waisai."
-  },
-  {
-    "id": "keg-006",
-    "nama": "Gotong Royong Kebersihan Lingkungan",
-    "tanggal": "2025-03-22",
-    "waktu_mulai": "06:00",
-    "waktu_selesai": "10:00",
-    "lokasi": "Seluruh Kelurahan Distrik Waisai",
-    "kategori": "Kegiatan",
-    "status": "selesai",
-    "keterangan": "Kegiatan gotong royong kebersihan lingkungan dalam rangka Hari Peduli Sampah Nasional."
-  },
-  {
-    "id": "keg-007",
-    "nama": "Pendaftaran Beasiswa Anak Nelayan",
-    "tanggal": "2025-04-01",
-    "waktu_mulai": "08:00",
-    "waktu_selesai": "16:00",
-    "lokasi": "Kantor Distrik Waisai",
-    "kategori": "Pendidikan",
-    "status": "akan-datang",
-    "keterangan": "Pembukaan pendaftaran beasiswa untuk anak-anak nelayan berprestasi di Raja Ampat."
-  },
-  {
-    "id": "keg-008",
-    "nama": "Rapat Koordinasi Kepala Kelurahan",
-    "tanggal": "2025-03-10",
-    "waktu_mulai": "10:00",
-    "waktu_selesai": "13:00",
-    "lokasi": "Ruang Rapat Distrik Waisai",
-    "kategori": "Pemerintahan",
-    "status": "selesai",
-    "keterangan": "Rapat koordinasi bulanan seluruh kepala kelurahan se-Distrik Waisai."
+    "keterangan": "Wajib bagi seluruh anggota tim kkn sorai waisai."
   },
 
-  {
-    "id": "keg-009",
-    "nama": "Posyandu Balita & Lansia",
-    "tanggal": "2025-04-15",
-    "waktu_mulai": "08:00",
-    "waktu_selesai": "11:00",
-    "lokasi": "Kelurahan Sapordanco",
-    "kategori": "Kesehatan",
-    "status": "akan-datang",
-    "keterangan": "Layanan posyandu rutin untuk pemantauan tumbuh kembang balita dan kesehatan lansia."
-  },
   {
     "id": "keg-010",
     "nama": "Pembangunan Jalan Lingkar — Seremoni",
