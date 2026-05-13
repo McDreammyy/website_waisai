@@ -1,0 +1,40 @@
+[
+  {
+    "id": "berita-001",
+    "judul": "Festival Sorai Waisai",
+    "tanggal": "2025-03-15",
+    "kategori": "Pemerintahan",
+    "ringkasan": "Kepala Distrik Waisai membuka secara resmi Musrenbang tahun 2025 yang dihadiri oleh seluruh kepala kelurahan, tokoh masyarakat, dan perwakilan organisasi pemuda Raja Ampat.",
+    "foto": [
+      "images/cover berita/1.festival.jpg"
+    ],
+    "konten": "Musyawarah Rencana Pembangunan (Musrenbang) Distrik Waisai tahun 2025 resmi dibuka pada Jumat (15/3) pagi. Kegiatan ini dihadiri oleh seluruh kepala kelurahan se-Distrik Waisai, tokoh masyarakat adat, perwakilan organisasi pemuda, serta unsur Forkopimda Raja Ampat.\n\nDalam sambutannya, Kepala Distrik Waisai menekankan pentingnya partisipasi aktif seluruh lapisan masyarakat dalam perencanaan pembangunan daerah. \"Musrenbang bukan sekadar formalitas, ini adalah wadah aspirasi nyata masyarakat Raja Ampat,\" ujar beliau.\n\nBeberapa prioritas pembangunan yang menjadi sorotan tahun ini meliputi peningkatan infrastruktur jalan lingkungan, pengembangan sarana air bersih, dan digitalisasi layanan administrasi kelurahan melalui program Waisai Smart Integrated Website.\n\nHasil Musrenbang ini akan menjadi dokumen resmi usulan kegiatan pembangunan yang akan disampaikan pada Musrenbang tingkat kabupaten."
+  },
+
+  {
+    "id": "berita-002",
+    "judul": "Malam Refleksi Sorai Waisai",
+    "tanggal": "2026-05-15",
+    "kategori": "Kesehatan",
+    "ringkasan": "Badminton bersama tim meningkatkan bonding dan kesehatan anggota",
+    "foto": [
+      ""
+    ],
+    "konten": ""
+  },
+
+  {
+    "id": "berita-003",
+    "judul": "Badminton Internal Sorai Waisai",
+    "tanggal": "2026-05-15",
+    "kategori": "Kesehatan",
+    "ringkasan": "Badminton bersama tim meningkatkan bonding dan kesehatan anggota",
+    "foto": [
+      ""
+    ],
+    "konten": ""
+  },
+
+
+
+]

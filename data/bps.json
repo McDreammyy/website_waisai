@@ -1,0 +1,22 @@
+{
+  "penduduk": 12847,
+  "laki": 6594,
+  "perempuan": 6253,
+  "kelurahan": 5,
+  "kk": 3214,
+  "tahun_data": 2024,
+  "sumber": "Badan Pusat Statistik Kabupaten Raja Ampat",
+  "per_kelurahan": [
+    { "nama": "Waisai Kota",   "slug": "waisai-kota",   "jumlah": 4210, "laki": 2156, "perempuan": 2054 },
+    { "nama": "Sapordanco",    "slug": "sapordanco",    "jumlah": 2190, "laki": 1105, "perempuan": 1085 },
+    { "nama": "Warmashit",      "slug": "Warmashit",      "jumlah": 1982, "laki": 1020, "perempuan": 962  },
+    { "nama": "Bonkawir", "slug": "bonkawir", "jumlah": 1625, "laki": 845,  "perempuan": 780  }
+  ],
+  "pertumbuhan": [
+    { "tahun": 2020, "jumlah": 11240 },
+    { "tahun": 2021, "jumlah": 11680 },
+    { "tahun": 2022, "jumlah": 12100 },
+    { "tahun": 2023, "jumlah": 12490 },
+    { "tahun": 2024, "jumlah": 12847 }
+  ]
+}

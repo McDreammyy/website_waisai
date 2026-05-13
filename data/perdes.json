@@ -1,0 +1,19 @@
+[
+
+
+  {
+    "id": "perdes-2024-000005",
+    "judul": "ini contoh file yang bisa di download",
+    "tahun": 20222020,
+    "deskripsi": "ini contoh file aja.",
+    "file_pdf": "docs/example.pdf"
+  },
+
+  {
+    "id": "perdes-2021-001",
+    "judul": "Peraturan Distrik Nomor 1 Tahun 2021 tentang Perlindungan Hukum Adat Masyarakat Raja Ampat",
+    "tahun": 2021,
+    "deskripsi": "Pengakuan dan perlindungan hak-hak masyarakat hukum adat Raja Ampat dalam pengelolaan sumber daya alam dan wilayah adat.",
+    "file_pdf": "docs/perdes-2021-001.pdf"
+  }
+]

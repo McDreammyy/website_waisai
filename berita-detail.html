@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Berita — Waisai Smart</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="berita">
+
+<!-- NAVBAR -->
+<nav id="navbar" class="scrolled">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🦅</div>
+        <div class="nav-logo-text">
+          <strong>Waisai Smart</strong>
+          <span>Distrik Waisai · Raja Ampat</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="berita.html" class="active">Berita</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="perdes.html">Perdes</a></li>
+        <li><a href="kelurahan.html">Kelurahan</a></li>
+        <li><a href="kontak.html" class="nav-cta">Kontak</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">🏠 Beranda</a>
+  <a href="berita.html">📰 Berita</a>
+  <a href="layanan.html">🏛 Layanan</a>
+  <a href="perdes.html">📋 Perdes</a>
+  <a href="kelurahan.html">🏘 Kelurahan</a>
+</div>
+
+<!-- BREADCRUMB -->
+<div style="padding: calc(var(--nav-height) + 16px) 0 0; background: var(--sand);">
+  <div class="container">
+    <div style="font-size:0.82rem; color: var(--text-light); padding: 12px 0; font-weight: 600;">
+      <a href="index.html" style="color:var(--ocean-teal)">Beranda</a>
+      <span style="margin: 0 8px;">›</span>
+      <a href="berita.html" style="color:var(--ocean-teal)">Berita</a>
+      <span style="margin: 0 8px;">›</span>
+      <span id="breadcrumbTitle">Detail Berita</span>
+    </div>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<div id="beritaDetail">
+  <div class="loading" style="padding: 80px 0;">
+    <div class="spinner"></div>
+    <p>Memuat berita...</p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="nav-logo-icon">🦅</div>
+          <div class="nav-logo-text">
+            <strong>Waisai Smart</strong>
+            <span>Distrik Waisai · Raja Ampat</span>
+          </div>
+        </a>
+        <p>Portal informasi digital Distrik Waisai, Kabupaten Raja Ampat.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigasi</h5>
+        <a href="index.html">Beranda</a>
+        <a href="berita.html">Berita</a>
+        <a href="layanan.html">Layanan</a>
+        <a href="perdes.html">Perdes</a>
+      </div>
+      <div class="footer-col">
+        <h5>Lainnya</h5>
+        <a href="kelurahan.html">Kelurahan</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+      <div class="footer-col">
+        <h5>Kontak</h5>
+        <a href="#">📍 Waisai, Raja Ampat</a>
+        <a href="tel:+62951">📞 (0951) 21000</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Waisai Smart Integrated Website</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+(async function() {
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get('id');
+  const container = document.getElementById('beritaDetail');
+
+  if (!id) {
+    container.innerHTML = '<div class="container" style="padding:80px 24px"><div class="empty-state"><div class="icon">❌</div><h3>Berita tidak ditemukan</h3><p><a href="berita.html" style="color:var(--ocean-teal)">← Kembali ke daftar berita</a></p></div></div>';
+    return;
+  }
+
+  try {
+    const berita = await fetchData('data/berita.json');
+    const b = berita.find(x => x.id === id);
+
+    if (!b) {
+      container.innerHTML = '<div class="container" style="padding:80px 24px"><div class="empty-state"><div class="icon">❌</div><h3>Berita tidak ditemukan</h3><p><a href="berita.html" style="color:var(--ocean-teal)">← Kembali ke daftar berita</a></p></div></div>';
+      return;
+    }
+
+    document.title = `${b.judul} — Waisai Smart`;
+    document.getElementById('breadcrumbTitle').textContent = b.judul.substring(0, 40) + '...';
+
+    const paragraphs = b.konten.split('\n\n').map(p => `<p>${p.trim()}</p>`).join('');
+
+    // Berita terkait
+    const terkait = berita.filter(x => x.id !== id && x.kategori === b.kategori).slice(0, 3);
+    const terkaitHTML = terkait.length ? `
+      <div style="margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--border);">
+        <h3 style="font-size:1.2rem; margin-bottom: 20px;">📰 Berita Terkait</h3>
+        <div style="display:grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap:16px;">
+          ${terkait.map(t => `
+            <a href="berita-detail.html?id=${t.id}" class="news-card">
+              <div class="news-card-img" style="height:140px">
+                ${t.foto ? `<img src="${t.foto}" alt="${t.judul}" loading="lazy">` : '📰'}
+              </div>
+              <div class="news-card-body">
+                <div class="news-card-meta">
+                  <span class="badge ${badgeClass(t.kategori)}">${t.kategori}</span>
+                  <span class="news-card-date">${formatDate(t.tanggal)}</span>
+                </div>
+                <h3 style="font-size:0.9rem">${t.judul}</h3>
+              </div>
+            </a>`).join('')}
+        </div>
+      </div>` : '';
+
+    container.innerHTML = `
+      <div class="berita-detail-content">
+        <div class="berita-detail-img">
+          ${b.foto ? `<img src="${b.foto}" alt="${b.judul}" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-lg)">` : '📰'}
+        </div>
+        <div class="berita-detail-meta">
+          <span class="badge ${badgeClass(b.kategori)}">${b.kategori}</span>
+          <span class="news-card-date">📅 ${formatDate(b.tanggal)}</span>
+          <span class="news-card-date">✍️ Redaksi Waisai Smart</span>
+        </div>
+        <h1>${b.judul}</h1>
+        <div style="background: var(--sky); border-left: 4px solid var(--ocean-teal); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 16px 20px; margin-bottom: 28px; font-style:italic; color:var(--text-mid); font-size:0.95rem;">
+          ${b.ringkasan}
+        </div>
+        <div class="berita-detail-body">${paragraphs}</div>
+        ${terkaitHTML}
+        <div style="margin-top:32px; padding-top:24px; border-top: 1px solid var(--border);">
+          <a href="berita.html" class="btn btn-ghost">← Kembali ke Daftar Berita</a>
+        </div>
+      </div>`;
+  } catch(e) {
+    renderError(container, 'Gagal memuat berita. Silakan coba lagi.');
+  }
+})();
+</script>
+</body>
+</html>

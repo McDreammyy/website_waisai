@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak — Waisai Smart</title>
+  <meta name="description" content="Hubungi Kantor Distrik Waisai, Raja Ampat. Alamat, telepon, email, dan jam layanan.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="kontak">
+
+<!-- NAVBAR -->
+<nav id="navbar" class="scrolled">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🦅</div>
+        <div class="nav-logo-text">
+          <strong>Waisai Smart</strong>
+          <span>Distrik Waisai · Raja Ampat</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="perdes.html">Perdes</a></li>
+        <li><a href="kelurahan.html">Kelurahan</a></li>
+        <li><a href="kontak.html" class="nav-cta active">Kontak</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">🏠 Beranda</a>
+  <a href="berita.html">📰 Berita</a>
+  <a href="layanan.html">🏛 Layanan</a>
+  <a href="perdes.html">📋 Perdes</a>
+  <a href="kelurahan.html">🏘 Kelurahan</a>
+  <a href="kontak.html">📞 Kontak</a>
+</div>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="container">
+    <div class="section-label">Hubungi Kami</div>
+    <h1>Kontak & Informasi</h1>
+    <p>Kami siap melayani pertanyaan dan keperluan Anda. Kunjungi atau hubungi kantor Distrik Waisai pada jam kerja.</p>
+  </div>
+</div>
+
+<section class="section-pad" style="background:var(--white);">
+  <div class="container">
+    <div class="kontak-grid">
+      <!-- FORM -->
+      <div class="reveal">
+        <div class="section-label">Kirim Pesan</div>
+        <h2 class="section-title" style="margin-bottom:24px;">Formulir Pengaduan & Pertanyaan</h2>
+
+        <div id="formSuccess" style="display:none; background:#d4edda; border:1px solid #c3e6cb; border-radius:var(--radius-md); padding:20px; margin-bottom:20px; color:#155724;">
+          ✅ Pesan Anda telah terkirim! Kami akan menghubungi Anda segera.
+        </div>
+
+        <form id="kontakForm">
+          <div class="kontak-form-group">
+            <label for="nama">Nama Lengkap *</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+            <div class="kontak-form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="email@contoh.com">
+            </div>
+            <div class="kontak-form-group">
+              <label for="telepon">No. Telepon</label>
+              <input type="tel" id="telepon" name="telepon" placeholder="08xx xxxx xxxx">
+            </div>
+          </div>
+          <div class="kontak-form-group">
+            <label for="topik">Topik *</label>
+            <select id="topik" name="topik" required>
+              <option value="">-- Pilih Topik --</option>
+              <option>Pertanyaan Layanan Publik</option>
+              <option>Pengaduan Pelayanan</option>
+              <option>Informasi Peraturan</option>
+              <option>Data Kependudukan</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+          <div class="kontak-form-group">
+            <label for="pesan">Pesan *</label>
+            <textarea id="pesan" name="pesan" placeholder="Tulis pesan atau pertanyaan Anda di sini..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+            📨 Kirim Pesan
+          </button>
+        </form>
+
+        <p style="font-size:0.78rem; color:var(--text-light); margin-top:12px;">
+          * Formulir ini untuk tujuan prototipe. Dalam implementasi nyata, hubungkan ke backend atau layanan email.
+        </p>
+      </div>
+
+      <!-- INFO -->
+      <div class="reveal">
+        <div class="section-label">Kantor Kami</div>
+        <h2 class="section-title" style="margin-bottom:24px;">Informasi Kontak</h2>
+
+        <div class="kontak-info-card">
+          <div class="kontak-info-icon">📍</div>
+          <div class="kontak-info-body">
+            <strong>Alamat</strong>
+            <p>Jl. Udang Merah No. 1, Waisai<br>Kabupaten Raja Ampat<br>Papua Barat Daya 98488</p>
+          </div>
+        </div>
+
+        <div class="kontak-info-card">
+          <div class="kontak-info-icon">📞</div>
+          <div class="kontak-info-body">
+            <strong>Telepon</strong>
+            <p><a href="tel:+62951" style="color:var(--ocean-teal)">(0951) 21000</a><br>
+            Fax: (0951) 21001</p>
+          </div>
+        </div>
+
+        <div class="kontak-info-card">
+          <div class="kontak-info-icon">✉️</div>
+          <div class="kontak-info-body">
+            <strong>Email</strong>
+            <p><a href="mailto:info@waisai.go.id" style="color:var(--ocean-teal)">info@waisai.go.id</a><br>
+            <a href="mailto:distrik.waisai@rajaampatkab.go.id" style="color:var(--ocean-teal)">distrik.waisai@rajaampatkab.go.id</a></p>
+          </div>
+        </div>
+
+        <div class="kontak-info-card">
+          <div class="kontak-info-icon">🕐</div>
+          <div class="kontak-info-body">
+            <strong>Jam Pelayanan</strong>
+            <p>Senin – Kamis: 08.00 – 16.00 WIT<br>
+            Jumat: 08.00 – 11.30 WIT<br>
+            Sabtu – Minggu: Libur</p>
+          </div>
+        </div>
+
+        <!-- Kantor Kelurahan -->
+        <div style="margin-top:28px; background:var(--sand); border-radius:var(--radius-md); padding:20px; border:1.5px solid var(--sand-dark);">
+
+          <h4 style="font-size:0.85rem; font-family:var(--font-body); font-weight:800; text-transform:uppercase; letter-spacing:0.07em; color:var(--ocean-teal); margin-bottom:14px;">
+            🏘 Kantor Kelurahan
+          </h4>
+
+          <div id="kelurahan-list" style="display:flex; flex-direction:column; gap:8px;">
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="nav-logo-icon">🦅</div>
+          <div class="nav-logo-text">
+            <strong>Waisai Smart</strong>
+            <span>Distrik Waisai · Raja Ampat</span>
+          </div>
+        </a>
+        <p>Portal informasi digital Distrik Waisai, Kabupaten Raja Ampat.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigasi</h5>
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="berita.html">Berita</a>
+        <a href="layanan.html">Layanan</a>
+      </div>
+      <div class="footer-col">
+        <h5>Lainnya</h5>
+        <a href="perdes.html">Perdes</a>
+        <a href="kelurahan.html">Kelurahan</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+      <div class="footer-col">
+        <h5>Kontak</h5>
+        <a href="#">📍 Waisai, Raja Ampat</a>
+        <a href="tel:+62951">📞 (0951) 21000</a>
+        <a href="mailto:info@waisai.go.id">✉ info@waisai.go.id</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Waisai Smart Integrated Website</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+document.getElementById('kontakForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  // Simulate form submission (in production, send to backend / email service)
+  const btn = this.querySelector('button[type=submit]');
+  btn.textContent = '⏳ Mengirim...';
+  btn.disabled = true;
+  setTimeout(() => {
+    document.getElementById('formSuccess').style.display = 'block';
+    this.reset();
+    btn.textContent = '📨 Kirim Pesan';
+    btn.disabled = false;
+    document.getElementById('formSuccess').scrollIntoView({ behavior: 'smooth' });
+  }, 1500);
+});
+</script>
+</body>
+</html>

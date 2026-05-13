@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layanan Publik — Waisai Smart</title>
+  <meta name="description" content="Prosedur dan persyaratan layanan administrasi publik Distrik Waisai: KTP, KK, surat domisili, surat usaha, dan lainnya.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="layanan">
+
+<!-- NAVBAR -->
+<nav id="navbar" class="scrolled">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🦅</div>
+        <div class="nav-logo-text">
+          <strong>Waisai Smart</strong>
+          <span>Distrik Waisai · Raja Ampat</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="layanan.html" class="active">Layanan</a></li>
+        <li><a href="perdes.html">Perdes</a></li>
+        <li><a href="kelurahan.html">Kelurahan</a></li>
+        <li><a href="kontak.html" class="nav-cta">Kontak</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">🏠 Beranda</a>
+  <a href="berita.html">📰 Berita</a>
+  <a href="layanan.html">🏛 Layanan Publik</a>
+  <a href="perdes.html">📋 Perdes</a>
+  <a href="kelurahan.html">🏘 Kelurahan</a>
+</div>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="container">
+    <div class="section-label">Administrasi Kependudukan</div>
+    <h1>Layanan Publik</h1>
+    <p>Informasi lengkap prosedur, persyaratan, dan estimasi waktu layanan administrasi kependudukan di Distrik Waisai — semua gratis untuk warga.</p>
+  </div>
+</div>
+
+<!-- INFO BANNER -->
+<div style="background: var(--sky); border-bottom: 1px solid var(--border); padding: 16px 0;">
+  <div class="container">
+    <div style="display:flex; gap:24px; flex-wrap:wrap; align-items:center; font-size:0.85rem; font-weight:600; color:var(--ocean-mid);">
+      <span>🕐 Jam Pelayanan: Senin – Jumat, 08.00 – 16.00 WIT</span>
+      <span>📍 Kantor Distrik Waisai, Jl. Udang Merah No. 1</span>
+      <span>💰 Semua layanan GRATIS</span>
+    </div>
+  </div>
+</div>
+
+<!-- LAYANAN GRID -->
+<section class="section-pad" style="background: var(--white);">
+  <div class="container">
+    <div class="reveal" style="margin-bottom: 40px;">
+      <div class="section-label">Klik kartu untuk melihat detail</div>
+      <h2 class="section-title">Semua Layanan Tersedia</h2>
+    </div>
+    <div class="layanan-grid" id="layananFull">
+      <div class="loading" style="grid-column:1/-1">
+        <div class="spinner"></div>
+        <p>Memuat layanan...</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LAYANAN MODAL -->
+<div class="modal-overlay" id="layananModalOverlay">
+  <div class="modal" id="layananModal">
+    <button class="modal-close" aria-label="Tutup">✕</button>
+    <div style="margin-bottom:6px"><span id="modalIcon" style="font-size:2rem"></span></div>
+    <h2 class="modal-title"></h2>
+    <p style="font-size:0.88rem; color:var(--text-mid); margin-bottom:16px" id="modalDesc"></p>
+    <div style="display:flex; gap:12px; flex-wrap:wrap; margin-bottom:24px;">
+      <div class="modal-duration badge badge-teal" id="modalDuration"></div>
+      <div class="badge badge-sand" id="modalBiaya"></div>
+    </div>
+    <div class="modal-section">
+      <h4>📌 Persyaratan Dokumen</h4>
+      <ul class="req-list modal-req"></ul>
+    </div>
+    <div class="modal-section">
+      <h4>📝 Langkah Prosedur</h4>
+      <ul class="step-list modal-steps"></ul>
+    </div>
+    <div style="margin-top:24px; padding-top: 20px; border-top: 1px solid var(--border);">
+      <p style="font-size:0.78rem; color:var(--text-light);">
+        ℹ️ Informasi lebih lanjut, hubungi kantor kelurahan setempat atau kantor Distrik Waisai.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="nav-logo-icon">🦅</div>
+          <div class="nav-logo-text">
+            <strong>Waisai Smart</strong>
+            <span>Distrik Waisai · Raja Ampat</span>
+          </div>
+        </a>
+        <p>Portal informasi digital Distrik Waisai, Kabupaten Raja Ampat.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Layanan</h5>
+        <a href="#">Pembuatan KTP</a>
+        <a href="#">Pembuatan KK</a>
+        <a href="#">Surat Domisili</a>
+        <a href="#">Surat Usaha</a>
+      </div>
+      <div class="footer-col">
+        <h5>Navigasi</h5>
+        <a href="index.html">Beranda</a>
+        <a href="berita.html">Berita</a>
+        <a href="perdes.html">Perdes</a>
+        <a href="kelurahan.html">Kelurahan</a>
+      </div>
+      <div class="footer-col">
+        <h5>Kontak</h5>
+        <a href="#">📍 Waisai, Raja Ampat</a>
+        <a href="tel:+62951">📞 (0951) 21000</a>
+        <a href="mailto:info@waisai.go.id">✉ info@waisai.go.id</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Waisai Smart Integrated Website</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+(async function() {
+  const container = document.getElementById('layananFull');
+  try {
+    const layanan = await fetchData('data/layanan.json');
+    window._layananData = layanan;
+
+    container.innerHTML = layanan.map(l => `
+      <div class="layanan-card reveal" onclick="showLayananDetail('${l.id}')">
+        <div class="layanan-icon">${l.ikon}</div>
+        <h4>${l.nama}</h4>
+        <p>${l.deskripsi}</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:auto;">
+          <div class="layanan-meta">⏱ ${l.estimasi_waktu}</div>
+          <div class="layanan-meta">💰 ${l.biaya}</div>
+        </div>
+      </div>`).join('');
+
+    container.querySelectorAll('.reveal').forEach(el => {
+      setTimeout(() => el.classList.add('visible'), 50);
+    });
+  } catch(e) {
+    renderError(container, 'Gagal memuat data layanan.');
+  }
+})();
+
+window.showLayananDetail = function(id) {
+  const l = (window._layananData || []).find(x => x.id === id);
+  if (!l) return;
+
+  const modal = document.getElementById('layananModal');
+  document.getElementById('modalIcon').textContent = l.ikon;
+  modal.querySelector('.modal-title').textContent = l.nama;
+  document.getElementById('modalDesc').textContent = l.deskripsi;
+  document.getElementById('modalDuration').textContent = '⏱ ' + l.estimasi_waktu;
+  document.getElementById('modalBiaya').textContent = '💰 ' + l.biaya;
+  modal.querySelector('.modal-req').innerHTML = l.persyaratan.map(r => `<li>${r}</li>`).join('');
+  modal.querySelector('.modal-steps').innerHTML = l.langkah.map((s,i) =>
+    `<li><span class="step-num">${i+1}</span><span>${s}</span></li>`).join('');
+
+  openModal('layananModalOverlay');
+};
+</script>
+</body>
+</html>

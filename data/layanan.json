@@ -1,0 +1,138 @@
+[
+  {
+    "id": "ktp",
+    "nama": "Pembuatan KTP Elektronik",
+    "ikon": "🪪",
+    "deskripsi": "Kartu Tanda Penduduk Elektronik (e-KTP) untuk warga yang telah berusia 17 tahun atau sudah menikah.",
+    "estimasi_waktu": "14 hari kerja",
+    "biaya": "Gratis",
+    "persyaratan": [
+      "Surat pengantar dari RT/RW",
+      "Kartu Keluarga (asli + fotokopi)",
+      "Akta Kelahiran (fotokopi)",
+      "Pas foto 3x4 cm (2 lembar) latar belakang merah",
+      "Surat keterangan pindah (jika pendatang baru)"
+    ],
+    "langkah": [
+      "Dapatkan surat pengantar dari RT/RW setempat",
+      "Datang ke kantor kelurahan dengan membawa seluruh berkas persyaratan",
+      "Petugas kelurahan memverifikasi berkas dan mengisi formulir F1.01",
+      "Lakukan perekaman data biometrik (foto, sidik jari, retina) di kantor Disdukcapil",
+      "Terima tanda terima pengajuan e-KTP",
+      "Ambil e-KTP setelah SMS notifikasi diterima atau sesuai jadwal yang ditentukan"
+    ]
+  },
+  {
+    "id": "kk",
+    "nama": "Pembuatan Kartu Keluarga",
+    "ikon": "👨‍👩‍👧‍👦",
+    "deskripsi": "Kartu Keluarga (KK) adalah dokumen resmi yang memuat data susunan, hubungan, dan jumlah anggota keluarga.",
+    "estimasi_waktu": "7 hari kerja",
+    "biaya": "Gratis",
+    "persyaratan": [
+      "Surat pengantar dari RT/RW",
+      "Kartu Keluarga lama (jika ada perubahan)",
+      "Akta Nikah/Surat Nikah (asli + fotokopi)",
+      "Akta Kelahiran seluruh anggota keluarga",
+      "Surat keterangan pindah (untuk pendatang baru)",
+      "Surat keterangan lahir (untuk penambahan anggota keluarga)"
+    ],
+    "langkah": [
+      "Ambil dan isi formulir F1.01 di kantor kelurahan",
+      "Serahkan formulir beserta seluruh berkas persyaratan kepada petugas",
+      "Petugas menginput data ke sistem SIAK",
+      "Berkas diteruskan ke Disdukcapil untuk pencetakan",
+      "KK yang telah ditandatangani Kepala Dinas diserahkan kembali ke kelurahan",
+      "Warga mengambil KK di kantor kelurahan"
+    ]
+  },
+  {
+    "id": "domisili",
+    "nama": "Surat Keterangan Domisili",
+    "ikon": "🏠",
+    "deskripsi": "Surat resmi yang menerangkan bahwa seseorang berdomisili di suatu wilayah kelurahan tertentu, diperlukan untuk berbagai keperluan administratif.",
+    "estimasi_waktu": "1-3 hari kerja",
+    "biaya": "Gratis",
+    "persyaratan": [
+      "Surat pengantar dari RT/RW",
+      "Fotokopi KTP pemohon",
+      "Fotokopi Kartu Keluarga",
+      "Surat pernyataan domisili bermaterai (jika tidak ada KTP setempat)"
+    ],
+    "langkah": [
+      "Datang ke kantor RT/RW untuk mendapatkan surat pengantar",
+      "Bawa surat pengantar dan persyaratan ke kantor kelurahan",
+      "Isi formulir permohonan surat keterangan domisili",
+      "Petugas memverifikasi data dan mencetak surat",
+      "Surat ditandatangani Lurah dan dibubuhi cap resmi",
+      "Pemohon menerima Surat Keterangan Domisili"
+    ]
+  },
+  {
+    "id": "usaha",
+    "nama": "Surat Keterangan Usaha",
+    "ikon": "🏪",
+    "deskripsi": "Surat yang menerangkan bahwa pemohon memiliki usaha yang beroperasi di wilayah kelurahan, diperlukan untuk pengurusan izin usaha dan keperluan perbankan.",
+    "estimasi_waktu": "3-5 hari kerja",
+    "biaya": "Gratis",
+    "persyaratan": [
+      "Fotokopi KTP pemohon",
+      "Fotokopi Kartu Keluarga",
+      "Surat pengantar dari RT/RW",
+      "Foto usaha / tempat usaha (minimal 2 lembar)",
+      "Surat pernyataan kepemilikan usaha bermaterai"
+    ],
+    "langkah": [
+      "Siapkan seluruh berkas persyaratan termasuk foto tempat usaha",
+      "Datang ke kantor kelurahan dan serahkan berkas kepada petugas",
+      "Petugas melakukan verifikasi lapangan ke lokasi usaha (jika diperlukan)",
+      "Surat keterangan diproses dan dibuat oleh petugas kelurahan",
+      "Surat ditandatangani Lurah",
+      "Pemohon mengambil Surat Keterangan Usaha di kantor kelurahan"
+    ]
+  },
+  {
+    "id": "skck-pengantar",
+    "nama": "Surat Pengantar SKCK",
+    "ikon": "📋",
+    "deskripsi": "Surat pengantar dari kelurahan sebagai persyaratan pengajuan Surat Keterangan Catatan Kepolisian (SKCK) di Polsek setempat.",
+    "estimasi_waktu": "1 hari kerja",
+    "biaya": "Gratis",
+    "persyaratan": [
+      "Fotokopi KTP",
+      "Fotokopi Kartu Keluarga",
+      "Surat pengantar dari RT/RW",
+      "Pas foto 4x6 cm (4 lembar) latar belakang merah"
+    ],
+    "langkah": [
+      "Datang ke kantor RT/RW untuk pengantar",
+      "Bawa ke kantor kelurahan dengan seluruh berkas",
+      "Petugas menerbitkan surat pengantar kelurahan",
+      "Bawa surat pengantar kelurahan ke Polsek untuk pembuatan SKCK"
+    ]
+  },
+  {
+    "id": "ahli-waris",
+    "nama": "Surat Keterangan Ahli Waris",
+    "ikon": "📜",
+    "deskripsi": "Surat yang menerangkan susunan ahli waris dari seorang yang telah meninggal dunia, diperlukan untuk pengurusan harta warisan dan aset.",
+    "estimasi_waktu": "5-7 hari kerja",
+    "biaya": "Gratis",
+    "persyaratan": [
+      "Surat Kematian dari RS/Puskesmas dan Kelurahan",
+      "KTP pemohon (ahli waris)",
+      "Kartu Keluarga almarhum/almarhumah",
+      "Akta Nikah (jika ada)",
+      "Akta Kelahiran seluruh ahli waris",
+      "Surat pernyataan ahli waris bermaterai, ditandatangani seluruh ahli waris dan 2 saksi"
+    ],
+    "langkah": [
+      "Siapkan semua dokumen persyaratan dan surat pernyataan yang telah ditandatangani",
+      "Datang ke kantor kelurahan dan serahkan berkas",
+      "Petugas menverifikasi keabsahan dokumen dan kelengkapan data",
+      "Proses pembuatan surat dilakukan oleh admin kelurahan",
+      "Surat diteruskan ke camat untuk pengesahan",
+      "Surat Keterangan Ahli Waris yang telah ditandatangani camat dapat diambil di kelurahan"
+    ]
+  }
+]

@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waisai Smart — Portal Informasi Distrik Waisai, Raja Ampat</title>
+  <meta name="description" content="Portal informasi resmi Distrik Waisai, Kabupaten Raja Ampat. Berita, data kependudukan, layanan publik, dan peraturan desa.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/kegiatan-table.css">
+</head>
+<body data-page="beranda">
+
+<!-- ═══ NAVBAR ═══ -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🦅</div>
+        <div class="nav-logo-text">
+          <strong>Waisai Smart</strong>
+          <span>Distrik Waisai · Raja Ampat</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="perdes.html">Perdes</a></li>
+        <li><a href="kelurahan.html">Kelurahan</a></li>
+        <li><a href="kontak.html" class="nav-cta">Kontak</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">🏠 Beranda</a>
+  <a href="tentang.html">ℹ️ Tentang Waisai</a>
+  <a href="berita.html">📰 Berita Raja Ampat</a>
+  <a href="layanan.html">🏛 Layanan Publik</a>
+  <a href="perdes.html">📋 Peraturan Desa</a>
+  <a href="kelurahan.html">🏘 Kelurahan</a>
+  <a href="kontak.html">📞 Kontak</a>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-dots"></div>
+  <div class="hero-waves">
+    <svg viewBox="0 0 1440 180" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,80 C360,160 1080,0 1440,80 L1440,180 L0,180 Z" fill="#ffffff" opacity="0.06"/>
+      <path d="M0,100 C480,180 960,40 1440,100 L1440,180 L0,180 Z" fill="#ffffff" opacity="0.1"/>
+      <path d="M0,120 C400,60 1040,160 1440,120 L1440,180 L0,180 Z" fill="#ffffff"/>
+    </svg>
+  </div>
+
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot">🌊</span>
+        Program KKN — Waisai Smart Integrated Website
+      </div>
+      <h1>Portal Informasi<br><em>Distrik Waisai</em>,<br>Raja Ampat</h1>
+      <p>Akses berita daerah, data kependudukan, layanan administrasi publik, dan inventarisasi peraturan dalam satu portal digital terpadu untuk masyarakat Raja Ampat.</p>
+      <div class="hero-actions">
+        <a href="layanan.html" class="btn btn-primary">🏛 Layanan Publik</a>
+        <a href="berita.html" class="btn btn-outline">📰 Baca Berita</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong data-count="12888" data-suffix="">12.847</strong>
+          <span>Total Penduduk</span>
+        </div>
+        <div class="hero-stat">
+          <strong data-count="5" data-suffix="">5</strong>
+          <span>Kelurahan</span>
+        </div>
+        <div class="hero-stat">
+          <strong data-count="6" data-suffix="">6</strong>
+          <span>Jenis Layanan</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TICKER ═══ -->
+<div class="ticker">
+  <div class="container">
+    <div class="ticker-inner">
+      <span class="ticker-label">📢 Info</span>
+      <div class="ticker-track">
+        <div class="ticker-content">
+          <span>Musrenbang Distrik Waisai 2025 resmi dibuka</span>
+          <span>Vaksinasi gratis April 2025 — hubungi Puskesmas Waisai</span>
+          <span>Pendaftaran Beasiswa Anak Nelayan Raja Ampat dibuka hingga 30 April 2025</span>
+          <span>Pembangunan Jalan Lingkar Pulau Waisai memasuki tahap akhir</span>
+          <span>Festival Pesisir Raja Ampat 2025 sukses digelar</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ KEGIATAN SECTION ═══ -->
+<section class="kegiatan-section section-pad" id="kegiatan">
+  <div class="container">
+    <div class="news-header reveal">
+      <div>
+        <div class="section-label">Agenda Distrik</div>
+        <h2 class="section-title">Jadwal Kegiatan</h2>
+        <p class="section-subtitle">Informasi kegiatan resmi pemerintahan dan masyarakat Distrik Waisai.</p>
+      </div>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="kegiatan-filter-bar reveal">
+      <div class="kegiatan-filter-group">
+        <label for="filterBulan">📅 Bulan</label>
+        <select id="filterBulan">
+          <option value="">Semua Bulan</option>
+          <option value="1">Januari</option>
+          <option value="2">Februari</option>
+          <option value="3">Maret</option>
+          <option value="4">April</option>
+          <option value="5">Mei</option>
+          <option value="6">Juni</option>
+          <option value="7">Juli</option>
+          <option value="8">Agustus</option>
+          <option value="9">September</option>
+          <option value="10">Oktober</option>
+          <option value="11">November</option>
+          <option value="12">Desember</option>
+        </select>
+      </div>
+      <div class="kegiatan-filter-group">
+        <label for="filterTahunKeg">📆 Tahun</label>
+        <select id="filterTahunKeg">
+          <option value="">Semua Tahun</option>
+        </select>
+      </div>
+      <div id="kegiatanCount" class="kegiatan-count-badge"></div>
+    </div>
+
+    <!-- Table Wrapper -->
+    <div class="kegiatan-table-wrapper reveal">
+      <table class="kegiatan-table" id="kegiatanTable">
+        <thead>
+          <tr>
+            <th style="width:44px">#</th>
+            <th>Nama Kegiatan</th>
+            <th>Tanggal</th>
+            <th>Waktu</th>
+            <th>Lokasi</th>
+            <th>Kategori</th>
+          </tr>
+        </thead>
+        <tbody id="kegiatanTbody">
+          <tr>
+            <td colspan="6" style="text-align:center; padding:32px;">
+              <div class="spinner" style="margin:0 auto 8px;"></div>
+              <span style="color:var(--text-light); font-size:0.88rem;">Memuat kegiatan...</span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ QUICK ACCESS ═══ -->
+<section class="quick-access">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Akses Cepat</div>
+      <h2 class="section-title">Apa yang Anda Cari?</h2>
+    </div>
+    <div class="quick-grid">
+      <a href="berita.html" class="quick-card reveal">
+        <div class="quick-icon">📰</div>
+        <h4>Berita Daerah</h4>
+        <p>Informasi terkini Raja Ampat</p>
+      </a>
+      <a href="layanan.html" class="quick-card reveal">
+        <div class="quick-icon">🏛</div>
+        <h4>Layanan Publik</h4>
+        <p>Prosedur administrasi kependudukan</p>
+      </a>
+      <a href="perdes.html" class="quick-card reveal">
+        <div class="quick-icon">📋</div>
+        <h4>Peraturan Desa</h4>
+        <p>Katalog dan unduh dokumen perdes</p>
+      </a>
+      <a href="kelurahan.html" class="quick-card reveal">
+        <div class="quick-icon">🏘</div>
+        <h4>Profil Kelurahan</h4>
+        <p>Info 5 kelurahan Distrik Waisai</p>
+      </a>
+      <a href="#statistik" class="quick-card reveal">
+        <div class="quick-icon">📊</div>
+        <h4>Data Penduduk</h4>
+        <p>Statistik kependudukan terkini</p>
+      </a>
+      <a href="kontak.html" class="quick-card reveal">
+        <div class="quick-icon">📞</div>
+        <h4>Kontak Kami</h4>
+        <p>Hubungi kantor distrik Waisai</p>
+      </a>
+      <a href="#kegiatan" class="quick-card reveal">
+        <div class="quick-icon">📅</div>
+        <h4>Jadwal Kegiatan</h4>
+        <p>Agenda resmi Distrik Waisai</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ BERITA SECTION ═══ -->
+<section class="news-section section-pad">
+  <div class="container">
+    <div class="news-header reveal">
+      <div>
+        <div class="section-label">Informasi Terbaru</div>
+        <h2 class="section-title">Berita & Pengumuman</h2>
+      </div>
+      <a href="berita.html" class="btn btn-ghost">Lihat Semua →</a>
+    </div>
+    <div id="heroNews">
+      <div class="loading">
+        <div class="spinner"></div>
+        <p>Memuat berita terkini...</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STATISTIK SECTION ═══ -->
+<section class="stats-section" id="statistik" id="statSection">
+  <div id="statSection" class="container">
+    <div class="stats-header reveal">
+      <div class="section-label">Data Kependudukan</div>
+      <h2 class="section-title">Statistik Distrik Waisai</h2>
+      <p class="section-subtitle">Data kependudukan resmi berdasarkan catatan administrasi Distrik Waisai, diperbarui secara berkala.</p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <span class="stat-icon">👥</span>
+        <span class="stat-number" data-count="12847" data-suffix="">0</span>
+        <span class="stat-label">Total Penduduk</span>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-icon">👨</span>
+        <span class="stat-number" data-count="6594" data-suffix="">0</span>
+        <span class="stat-label">Laki-laki</span>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-icon">👩</span>
+        <span class="stat-number" data-count="6253" data-suffix="">0</span>
+        <span class="stat-label">Perempuan</span>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-icon">🏘</span>
+        <span class="stat-number" data-count="4" data-suffix="">0</span>
+        <span class="stat-label">Kelurahan</span>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-icon">🏠</span>
+        <span class="stat-number" data-count="3214" data-suffix="">0</span>
+        <span class="stat-label">Kepala Keluarga</span>
+      </div>
+    </div>
+
+    <div class="chart-wrapper reveal">
+      <p class="chart-title">📊 Distribusi Penduduk per Kelurahan (2024)</p>
+      <div class="bar-chart" id="pendudukChart">
+        <div class="loading"><div class="spinner"></div><p>Memuat grafik...</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ LAYANAN SECTION ═══ -->
+<section class="layanan-section section-pad">
+  <div class="container">
+    <div class="news-header reveal">
+      <div>
+        <div class="section-label">Administrasi Kependudukan</div>
+        <h2 class="section-title">Layanan Publik</h2>
+        <p class="section-subtitle">Prosedur dan persyaratan layanan administrasi kependudukan di Distrik Waisai.</p>
+      </div>
+      <a href="layanan.html" class="btn btn-ghost">Lihat Semua →</a>
+    </div>
+    <div class="layanan-grid" id="layananPreview">
+      <div class="loading"><div class="spinner"></div><p>Memuat layanan...</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Layanan Modal -->
+<div class="modal-overlay" id="layananModalOverlay">
+  <div class="modal" id="layananModal">
+    <button class="modal-close" aria-label="Tutup">✕</button>
+    <h2 class="modal-title"></h2>
+    <div class="modal-duration badge badge-teal"></div>
+    <div class="modal-section">
+      <h4>📌 Persyaratan</h4>
+      <ul class="req-list modal-req"></ul>
+    </div>
+    <div class="modal-section">
+      <h4>📝 Langkah-Langkah</h4>
+      <ul class="step-list modal-steps"></ul>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ KELURAHAN SECTION ═══ -->
+<section class="kelurahan-section section-pad">
+  <div class="container">
+    <div class="news-header reveal">
+      <div>
+        <div class="section-label">Wilayah Administrasi</div>
+        <h2 class="section-title">Kelurahan Distrik Waisai</h2>
+      </div>
+      <a href="kelurahan.html" class="btn btn-ghost">Lihat Semua →</a>
+    </div>
+    <div class="kelurahan-grid" id="kelurahanPreview">
+      <div class="loading"><div class="spinner"></div><p>Memuat...</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PERDES SECTION ═══ -->
+<section class="perdes-section section-pad">
+  <div class="container">
+    <div class="news-header reveal">
+      <div>
+        <div class="section-label">Dokumen Resmi</div>
+        <h2 class="section-title">Peraturan Distrik Terbaru</h2>
+      </div>
+      <a href="perdes.html" class="btn btn-ghost">Lihat Semua →</a>
+    </div>
+    <div class="perdes-list" id="perdesPreview">
+      <div class="loading"><div class="spinner"></div><p>Memuat...</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SPONSOR SECTION ═══ -->
+<section class="sponsor-section">
+  <div class="container">
+
+    <div class="sponsor-header reveal">
+      <div class="sponsor-divider-line"></div>
+      <span class="sponsor-label">Didukung Oleh</span>
+      <div class="sponsor-divider-line"></div>
+    </div>
+
+    <!-- Pemerintah -->
+    <div class="sponsor-group reveal">
+      <p class="sponsor-group-title">🏛 Instansi </p>
+      <div class="sponsor-row sponsor-row-gov">
+        <div class="sponsor-logo-card sponsor-gov">
+          <div class="sponsor-logo-placeholder">
+            <img src="images/1.logo/logo pemerintah.jpeg" alt="Pemkab Raja Ampat">
+          </div>
+          <span class="sponsor-name">Pemerintah Kabupaten<br>Raja Ampat</span>
+        </div>
+
+
+        <div class="sponsor-logo-card sponsor-gov">
+          <div class="sponsor-logo-placeholder">
+            <img src="images/1.logo/LOGO UGM.jpg" alt="Pemkab Raja Ampat">
+          </div>
+          <span class="sponsor-name">Universitas Gadjah Mada</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mitra & Sponsor -->
+    <div class="sponsor-group reveal">
+      <p class="sponsor-group-title">🤝 Mitra & Sponsor KKN</p>
+      <div class="sponsor-row sponsor-row-mitra">
+        <div class="sponsor-logo-card sponsor-mitra">
+          <div class="sponsor-logo-placeholder">
+             <img src="images/3.sponsor/alternatifa.png">
+          </div>
+          <span class="sponsor-name">Alternatifa</span>
+        </div>
+
+
+        <div class="sponsor-logo-card sponsor-mitra">
+          <div class="sponsor-logo-placeholder">
+            <img src="images/3.sponsor/wika.png">
+          </div>
+          <span class="sponsor-name">Sponsor 2</span>
+        </div>
+
+
+        <div class="sponsor-logo-card sponsor-mitra">
+          <div class="sponsor-logo-placeholder">
+            <img src="images/3.sponsor/pln.PNG">
+          </div>
+          <span class="sponsor-name">Sponsor 3</span>
+        </div>
+
+
+        <div class="sponsor-logo-card sponsor-mitra">
+          <div class="sponsor-logo-placeholder">
+            <img src="images/3.sponsor/pertamina.png">
+          </div>
+          <span class="sponsor-name">Sponsor 4</span>
+        </div>
+
+
+        <div class="sponsor-logo-card sponsor-mitra">
+          <div class="sponsor-logo-placeholder">
+            <img src="images/3.sponsor/hostinger.PNG">
+          </div>
+          <span class="sponsor-name">Sponsor 5</span>
+        </div>
+
+
+        <div class="sponsor-logo-card sponsor-mitra">
+          <div class="sponsor-logo-placeholder">
+            <img src="images/3.sponsor/bankindonesia.PNG">
+          </div>
+          <span class="sponsor-name">Sponsor 6</span>
+        </div>
+
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="nav-logo-icon">🦅</div>
+          <div class="nav-logo-text">
+            <strong>Waisai Smart</strong>
+            <span>Distrik Waisai · Raja Ampat</span>
+          </div>
+        </a>
+        <p>Portal informasi digital Distrik Waisai sebagai bagian dari program digitalisasi pemerintahan Raja Ampat. Dibangun dalam program KKN Waisai Smart Integrated Website.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn">📘</a>
+          <a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">🐦</a>
+          <a href="#" class="social-btn">📺</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Navigasi</h5>
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang Waisai</a>
+        <a href="berita.html">Berita Daerah</a>
+        <a href="layanan.html">Layanan Publik</a>
+      </div>
+      <div class="footer-col">
+        <h5>Informasi</h5>
+        <a href="perdes.html">Peraturan Desa</a>
+        <a href="kelurahan.html">Daftar Kelurahan</a>
+        <a href="#statistik">Data Penduduk</a>
+        <a href="kontak.html">Kontak Kami</a>
+      </div>
+      <div class="footer-col">
+        <h5>Kontak</h5>
+        <a href="#">📍 Waisai, Raja Ampat<br>Papua Barat Daya 98488</a>
+        <a href="tel:+62951">📞 (0951) 21000</a>
+        <a href="/cdn-cgi/l/email-protection#4c25222a230c3b2d253f2d25622b23622528">✉ <span class="__cf_email__" data-cfemail="5c35323a331c2b3d352f3d35723b33723538">[email&#160;protected]</span></a>
+        <a href="#">🕐 Senin–Jumat 08.00–16.00</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Waisai Smart Integrated Website — Program KKN Distrik Waisai, Raja Ampat</p>
+      <p>Didukung oleh Pemerintah Distrik Waisai, Kabupaten Raja Ampat</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+// ─── KEGIATAN TABLE LOGIC ───
+(async function() {
+  const tbody       = document.getElementById('kegiatanTbody');
+  const filterBulan = document.getElementById('filterBulan');
+  const filterTahun = document.getElementById('filterTahunKeg');
+  const countBadge  = document.getElementById('kegiatanCount');
+  let allKegiatan   = [];
+
+  const BULAN_ID = ['','Januari','Februari','Maret','April','Mei','Juni',
+                       'Juli','Agustus','September','Oktober','November','Desember'];
+
+  const KATEGORI_BADGE = {
+    'Pemerintahan': 'badge-ocean',
+    'Kesehatan':    'badge-teal',
+    'Kegiatan':     'badge-coral',
+    'Pendidikan':   'badge-purple',
+    'Pengumuman':   'badge-sand',
+  };
+
+  function formatTanggal(str) {
+    const d = new Date(str);
+    return d.getDate() + ' ' + BULAN_ID[d.getMonth()+1] + ' ' + d.getFullYear();
+  }
+
+  function renderTable(data) {
+    countBadge.textContent = data.length + ' kegiatan';
+    countBadge.style.display = data.length ? 'inline-flex' : 'none';
+
+    if (!data.length) {
+      tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;padding:40px;color:var(--text-light);">😔 Tidak ada kegiatan untuk filter yang dipilih.</td></tr>';
+      return;
+    }
+
+    const sorted = [...data].sort((a, b) => new Date(a.tanggal) - new Date(b.tanggal));
+
+    tbody.innerHTML = sorted.map((k, i) => '<tr class="kegiatan-row' + (k.status === 'akan-datang' ? ' kegiatan-upcoming' : '') + '">' +
+      '<td class="kegiatan-num">' + (i + 1) + '</td>' +
+      '<td><div class="kegiatan-nama">' + k.nama + '</div>' +
+        (k.keterangan ? '<div class="kegiatan-ket">' + k.keterangan + '</div>' : '') +
+      '</td>' +
+      '<td class="kegiatan-tanggal"><span class="kegiatan-date-chip">' + formatTanggal(k.tanggal) + '</span></td>' +
+      '<td class="kegiatan-waktu">🕐 ' + k.waktu_mulai + (k.waktu_selesai ? ' – ' + k.waktu_selesai : '') + ' WIT</td>' +
+      '<td class="kegiatan-lokasi">📍 ' + k.lokasi + '</td>' +
+      '<td><span class="badge ' + (KATEGORI_BADGE[k.kategori] || 'badge-sand') + '" style="font-size:0.72rem;">' + k.kategori + '</span></td>' +
+      '</tr>'
+    ).join('');
+  }
+
+  function applyFilters() {
+    const bulan = filterBulan.value;
+    const tahun = filterTahun.value;
+    const filtered = allKegiatan.filter(k => {
+      const d = new Date(k.tanggal);
+      const matchBulan = !bulan || (d.getMonth() + 1) === parseInt(bulan);
+      const matchTahun = !tahun || d.getFullYear() === parseInt(tahun);
+      return matchBulan && matchTahun;
+    });
+    renderTable(filtered);
+  }
+
+  try {
+    allKegiatan = await fetchData('data/kegiatan.json');
+    const years = [...new Set(allKegiatan.map(k => new Date(k.tanggal).getFullYear()))].sort((a,b) => b-a);
+    years.forEach(y => {
+      filterTahun.innerHTML += '<option value="' + y + '">' + y + '</option>';
+    });
+    renderTable(allKegiatan);
+    filterBulan.addEventListener('change', applyFilters);
+    filterTahun.addEventListener('change', applyFilters);
+  } catch(e) {
+    tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;padding:40px;color:var(--text-light);">❌ Gagal memuat data kegiatan.</td></tr>';
+  }
+})();
+</script>
+</body>
+</html>

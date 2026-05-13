@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berita & Informasi — Waisai Smart</title>
+  <meta name="description" content="Berita terkini, kegiatan masyarakat, dan pengumuman resmi dari Distrik Waisai, Raja Ampat.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="berita">
+
+<!-- NAVBAR -->
+<nav id="navbar" class="scrolled">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🦅</div>
+        <div class="nav-logo-text">
+          <strong>Waisai Smart</strong>
+          <span>Distrik Waisai · Raja Ampat</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="berita.html" class="active">Berita</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="perdes.html">Perdes</a></li>
+        <li><a href="kelurahan.html">Kelurahan</a></li>
+        <li><a href="kontak.html" class="nav-cta">Kontak</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">🏠 Beranda</a>
+  <a href="tentang.html">ℹ️ Tentang Waisai</a>
+  <a href="berita.html">📰 Berita Raja Ampat</a>
+  <a href="layanan.html">🏛 Layanan Publik</a>
+  <a href="perdes.html">📋 Peraturan Desa</a>
+  <a href="kelurahan.html">🏘 Kelurahan</a>
+  <a href="kontak.html">📞 Kontak</a>
+</div>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="container">
+    <div class="section-label">Informasi Daerah</div>
+    <h1>Berita Raja Ampat</h1>
+    <p>Informasi terkini tentang kegiatan pemerintahan, masyarakat, dan pengumuman resmi Distrik Waisai.</p>
+  </div>
+</div>
+
+<!-- BERITA CONTENT -->
+<section class="section-pad">
+  <div class="container">
+    <!-- Filters -->
+    <div class="berita-filters" id="beritaFilters">
+      <button class="filter-btn active" data-filter="semua">Semua</button>
+      <button class="filter-btn" data-filter="Pemerintahan">🏛 Pemerintahan</button>
+      <button class="filter-btn" data-filter="Kegiatan">🎉 Kegiatan</button>
+      <button class="filter-btn" data-filter="Pengumuman">📢 Pengumuman</button>
+      <button class="filter-btn" data-filter="Pendidikan">🎓 Pendidikan</button>
+      <button class="filter-btn" data-filter="Kesehatan">🏥 Kesehatan</button>
+    </div>
+
+    <!-- Berita Grid -->
+    <div class="berita-grid" id="beritaGrid">
+      <div class="loading" style="grid-column:1/-1">
+        <div class="spinner"></div>
+        <p>Memuat berita...</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="nav-logo-icon">🦅</div>
+          <div class="nav-logo-text">
+            <strong>Waisai Smart</strong>
+            <span>Distrik Waisai · Raja Ampat</span>
+          </div>
+        </a>
+        <p>Portal informasi digital Distrik Waisai, Kabupaten Raja Ampat.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigasi</h5>
+        <a href="index.html">Beranda</a>
+        <a href="berita.html">Berita</a>
+        <a href="layanan.html">Layanan</a>
+        <a href="perdes.html">Perdes</a>
+      </div>
+      <div class="footer-col">
+        <h5>Kategori Berita</h5>
+        <a href="#">Pemerintahan</a>
+        <a href="#">Kegiatan</a>
+        <a href="#">Pengumuman</a>
+        <a href="#">Pendidikan</a>
+      </div>
+      <div class="footer-col">
+        <h5>Kontak</h5>
+        <a href="#">📍 Waisai, Raja Ampat</a>
+        <a href="tel:+62951">📞 (0951) 21000</a>
+        <a href="mailto:info@waisai.go.id">✉ info@waisai.go.id</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Waisai Smart Integrated Website</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+// ─── BERITA PAGE LOGIC ───
+(async function() {
+  const grid = document.getElementById('beritaGrid');
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  let allBerita = [];
+  let activeFilter = 'semua';
+
+  function renderBerita(data) {
+    if (!data.length) {
+      renderEmpty(grid, 'Tidak ada berita untuk kategori ini.');
+      return;
+    }
+    grid.innerHTML = data.map(b => `
+      <a href="berita-detail.html?id=${b.id}" class="news-card reveal">
+        <div class="news-card-img">
+          ${b.foto ? `<img src="${b.foto}" alt="${b.judul}" loading="lazy">` : '📰'}
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span class="badge ${badgeClass(b.kategori)}">${b.kategori}</span>
+            <span class="news-card-date">${formatDate(b.tanggal)}</span>
+          </div>
+          <h3>${b.judul}</h3>
+          <p>${b.ringkasan}</p>
+        </div>
+      </a>`).join('');
+
+    // Trigger reveals
+    grid.querySelectorAll('.reveal').forEach(el => {
+      setTimeout(() => el.classList.add('visible'), 50);
+    });
+  }
+
+  try {
+    allBerita = await fetchData('data/berita.json');
+    allBerita.sort((a, b) => new Date(b.tanggal) - new Date(a.tanggal));
+    renderBerita(allBerita);
+  } catch(e) {
+    renderError(grid, 'Gagal memuat berita.');
+  }
+
+  // Filter
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeFilter = btn.dataset.filter;
+      const filtered = activeFilter === 'semua'
+        ? allBerita
+        : allBerita.filter(b => b.kategori === activeFilter);
+      renderBerita(filtered);
+    });
+  });
+})();
+</script>
+</body>
+</html>

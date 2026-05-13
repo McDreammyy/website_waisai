@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelurahan — Waisai Smart</title>
+  <meta name="description" content="Profil kelurahan di Distrik Waisai: Waisai Kota, Sapordanco, Warmashit, dan Bonkawir.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="kelurahan">
+
+<!-- NAVBAR -->
+<nav id="navbar" class="scrolled">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🦅</div>
+        <div class="nav-logo-text">
+          <strong>Waisai Smart</strong>
+          <span>Distrik Waisai · Raja Ampat</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="perdes.html">Perdes</a></li>
+        <li><a href="kelurahan.html" class="active">Kelurahan</a></li>
+        <li><a href="kontak.html" class="nav-cta">Kontak</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">🏠 Beranda</a>
+  <a href="berita.html">📰 Berita</a>
+  <a href="layanan.html">🏛 Layanan</a>
+  <a href="perdes.html">📋 Perdes</a>
+  <a href="kelurahan.html">🏘 Kelurahan</a>
+</div>
+
+<!-- ─── LISTING VIEW ─── -->
+<div id="listingView">
+  <div class="page-header">
+    <div class="container">
+      <div class="section-label">Wilayah Administrasi</div>
+      <h1>Daftar Kelurahan</h1>
+      <p>Distrik Waisai terdiri dari 4 kelurahan yang tersebar di Pulau Waigeo dan sekitarnya, Kabupaten Raja Ampat.</p>
+    </div>
+  </div>
+
+  <section class="section-pad" style="background: var(--white);">
+    <div class="container">
+      <div class="kelurahan-grid" id="kelurahanList">
+        <div class="loading" style="grid-column:1/-1">
+          <div class="spinner"></div>
+          <p>Memuat kelurahan...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ─── DETAIL VIEW ─── -->
+<div id="detailView" style="display:none;">
+  <div style="padding: calc(var(--nav-height) + 16px) 0 0; background: var(--sand);">
+    <div class="container">
+      <div style="font-size:0.82rem; color: var(--text-light); padding: 12px 0; font-weight: 600;">
+        <a href="kelurahan.html" style="color:var(--ocean-teal)">Beranda</a>
+        <span style="margin: 0 8px;">›</span>
+        <a href="kelurahan.html" style="color:var(--ocean-teal)">Kelurahan</a>
+        <span style="margin: 0 8px;">›</span>
+        <span id="breadcrumbKel">Detail</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="kelurahanDetail" style="padding: 40px 0 80px; background:var(--white);">
+    <div class="loading">
+      <div class="spinner"></div>
+      <p>Memuat data kelurahan...</p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="nav-logo-icon">🦅</div>
+          <div class="nav-logo-text">
+            <strong>Waisai Smart</strong>
+            <span>Distrik Waisai · Raja Ampat</span>
+          </div>
+        </a>
+        <p>Portal informasi digital Distrik Waisai, Kabupaten Raja Ampat.</p>
+      </div>
+      <div class="footer-col">
+            <h5>Kelurahan</h5>
+            <a href="kelurahan.html?slug=waisai-kota">Waisai Kota</a>
+            <a href="kelurahan.html?slug=sapordanco">Sapordanco</a>
+            <a href="kelurahan.html?slug=warmashit">Warmashit</a>
+            <a href="kelurahan.html?slug=bonkawir">Bonkawir</a>
+      </div>
+      <div class="footer-col">
+        <h5>Navigasi</h5>
+        <a href="index.html">Beranda</a>
+        <a href="berita.html">Berita</a>
+        <a href="layanan.html">Layanan</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+      <div class="footer-col">
+        <h5>Kontak</h5>
+        <a href="#">📍 Waisai, Raja Ampat</a>
+        <a href="tel:+62951">📞 (0951) 21000</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Waisai Smart Integrated Website</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+const KELURAHAN_PLACEHOLDER = {
+  'waisai-kota': {
+    nama: 'Kelurahan Waisai Kota', penduduk: 2840, laki: 1468, perempuan: 1372, kk: 710,
+    profil: 'Kelurahan Waisai Kota terletak di bagian timur Pulau Waigeo, dikenal sebagai kawasan nelayan tradisional dengan kekayaan hasil laut yang melimpah. Masyarakat Waisai Kota menjaga tradisi melaut secara turun-temurun sambil berpartisipasi dalam program konservasi laut Raja Ampat.',
+    fasilitas: ['Kantor Kelurahan', 'Puskesmas Pembantu', 'SD Negeri Waisai Kota', 'Dermaga Nelayan', 'Masjid Al-Bahar'],
+    kontak: { telepon: '(0951) 21002', email: 'kelurahan.Waisai Kota@rajaampatkab.go.id', jam_buka: 'Senin – Jumat, 08.00 – 16.00 WIT', alamat: 'Jl. Nelayan Waisai Kota, Waisai' },
+    lurah: 'Jusuf Arfan, S.IP'
+  },
+  'sapordanco': {
+    nama: 'Kelurahan Sapordanco', penduduk: 2190, laki: 1105, perempuan: 1085, kk: 548,
+    profil: 'Sapordanco adalah kelurahan yang memiliki potensi wisata alam yang besar, terletak di kawasan strategis yang menghubungkan beberapa pulau kecil di sekitar Waisai. Perkembangan sektor ekowisata menjadi harapan utama peningkatan kesejahteraan masyarakat.',
+    fasilitas: ['Kantor Kelurahan', 'Posyandu', 'SD Negeri Sapordanco', 'Dermaga', 'Gereja GKII'],
+    kontak: { telepon: '(0951) 21003', email: 'kelurahan.sapordanco@rajaampatkab.go.id', jam_buka: 'Senin – Jumat, 08.00 – 16.00 WIT', alamat: 'Jl. Sapordanco, Waisai' },
+    lurah: 'Beatrix Mambrasar, S.E'
+  },
+  'warmashit': {
+    nama: 'Kelurahan Warmashit', penduduk: 1982, laki: 1020, perempuan: 962, kk: 496,
+    profil: 'Warmashit merupakan kelurahan yang sedang berkembang dengan potensi lahan pertanian dan perikanan yang cukup besar. Letaknya yang agak dalam dari pantai memberikan karakteristik berbeda dengan kelurahan pesisir lainnya di Distrik Waisai.',
+    fasilitas: ['Kantor Kelurahan', 'Puskesmas Pembantu', 'SD Inpres Warmashit', 'Lapangan Olahraga'],
+    kontak: { telepon: '(0951) 21004', email: 'kelurahan.Warmashit@rajaampatkab.go.id', jam_buka: 'Senin – Jumat, 08.00 – 16.00 WIT', alamat: 'Jl. Warmashit Raya, Waisai' },
+    lurah: 'Petrus Rumabar'
+  },
+  'bonkawir': {
+    nama: 'Kelurahan Bonkawir', penduduk: 1625, laki: 845, perempuan: 780, kk: 406,
+    profil: 'Warmashit merupakan kelurahan yang sedang berkembang dengan potensi lahan pertanian dan perikanan yang cukup besar. Letaknya yang agak dalam dari pantai memberikan karakteristik berbeda dengan kelurahan pesisir lainnya di Distrik Waisai.',
+    fasilitas: ['Kantor Kelurahan', 'Puskesmas Pembantu', 'SD Inpres Warmashit', 'Lapangan Olahraga'],
+    kontak: { telepon: '(0951) 21004', email: 'kelurahan.Warmashit@rajaampatkab.go.id', jam_buka: 'Senin – Jumat, 08.00 – 16.00 WIT', alamat: 'Jl. Warmashit Raya, Waisai' },
+    lurah: 'Petrus Rumabar'
+  }
+};
+
+(async function() {
+  const params = new URLSearchParams(window.location.search);
+  const slug = params.get('slug');
+
+  if (slug) {
+    // Show detail view
+    document.getElementById('listingView').style.display = 'none';
+    document.getElementById('detailView').style.display = 'block';
+    loadKelurahanDetail(slug);
+  } else {
+    // Show listing
+    loadKelurahanListing();
+  }
+})();
+
+async function loadKelurahanListing() {
+  const container = document.getElementById('kelurahanList');
+  try {
+    const bps = await fetchData('data/bps.json');
+    container.innerHTML = bps.per_kelurahan.map(k => `
+      <a href="kelurahan.html?slug=${k.slug}" class="kelurahan-card reveal"
+         style="text-align:left; padding:28px;">
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+          <div class="kel-icon" style="flex-shrink:0">🏘</div>
+          <div>
+            <h4 style="font-size:1rem; margin-bottom:4px;">${k.nama}</h4>
+            <p style="font-size:0.78rem;">Distrik Waisai, Raja Ampat</p>
+          </div>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+          <div style="background:rgba(255,255,255,0.6); border-radius:8px; padding:10px; text-align:center; transition:var(--transition);">
+            <strong style="font-size:1.1rem; font-family:var(--font-head); display:block;">${k.jumlah.toLocaleString('id-ID')}</strong>
+            <span style="font-size:0.7rem; color:var(--text-light); text-transform:uppercase; letter-spacing:0.05em; font-weight:700;">Penduduk</span>
+          </div>
+          <div style="background:rgba(255,255,255,0.6); border-radius:8px; padding:10px; text-align:center;">
+            <strong style="font-size:1.1rem; font-family:var(--font-head); display:block;">~${Math.round(k.jumlah/3.9).toLocaleString('id-ID')}</strong>
+            <span style="font-size:0.7rem; color:var(--text-light); text-transform:uppercase; letter-spacing:0.05em; font-weight:700;">KK</span>
+          </div>
+        </div>
+        <div style="margin-top:14px; font-size:0.82rem; color:var(--ocean-teal); font-weight:700; transition:var(--transition);">
+          Lihat Profil Lengkap →
+        </div>
+      </a>`).join('');
+
+    container.querySelectorAll('.reveal').forEach(el => {
+      setTimeout(() => el.classList.add('visible'), 50);
+    });
+  } catch(e) {
+    renderError(container, 'Gagal memuat daftar kelurahan.');
+  }
+}
+
+async function loadKelurahanDetail(slug) {
+  const container = document.getElementById('kelurahanDetail');
+
+  let data;
+  try {
+    // Try to load specific JSON
+    data = await fetchData(`data/kelurahan-${slug}.json`);
+  } catch {
+    // Fall back to placeholder
+    const ph = KELURAHAN_PLACEHOLDER[slug.toLowerCase()];
+    if (ph) {
+      data = {
+        nama: ph.nama,
+        distrik: 'Distrik Waisai',
+        kabupaten: 'Kabupaten Raja Ampat',
+        profil: ph.profil,
+        statistik: { penduduk: ph.penduduk, laki: ph.laki, perempuan: ph.perempuan, kk: ph.kk, rt: 6, rw: 2 },
+        pejabat: { lurah: ph.lurah, sekretaris: '-', kasi_pemerintahan: '-', kasi_pelayanan: '-' },
+        kontak: ph.kontak,
+        fasilitas: ph.fasilitas,
+        potensi: ['Perikanan', 'Pariwisata bahari', 'Pertanian']
+      };
+    } else {
+      renderError(container, 'Data kelurahan belum tersedia.');
+      return;
+    }
+  }
+
+  document.title = `${data.nama} — Waisai Smart`;
+  document.getElementById('breadcrumbKel').textContent = data.nama;
+
+  container.innerHTML = `
+    <div class="container">
+      <div style="margin-bottom:8px"><span class="badge badge-teal">${data.distrik}</span></div>
+      <h1 style="font-size:clamp(1.6rem,4vw,2.4rem); margin-bottom:8px;">${data.nama}</h1>
+      <p style="color:var(--text-light); font-size:0.9rem; margin-bottom:40px;">
+        ${data.kabupaten}, ${data.provinsi || 'Papua Barat Daya'}
+      </p>
+
+      <div class="kelurahan-profile">
+        <!-- SIDEBAR -->
+        <div class="kelurahan-sidebar">
+          <h3 style="font-size:1rem; font-family:var(--font-body); margin-bottom:20px; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:var(--ocean-teal); font-size:0.8rem;">
+            📊 Statistik
+          </h3>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:24px;">
+            ${[
+              ['👥', data.statistik.penduduk?.toLocaleString('id-ID'), 'Penduduk'],
+              ['👨', data.statistik.laki?.toLocaleString('id-ID'), 'Laki-laki'],
+              ['👩', data.statistik.perempuan?.toLocaleString('id-ID'), 'Perempuan'],
+              ['🏠', data.statistik.kk?.toLocaleString('id-ID'), 'KK'],
+              ['🏘', data.statistik.rw || '-', 'RW'],
+              ['🗺', data.statistik.rt || '-', 'RT'],
+            ].map(([icon, val, label]) => `
+              <div style="background:var(--white); border-radius:10px; padding:12px; text-align:center; border:1px solid var(--border);">
+                <div style="font-size:1.2rem; margin-bottom:4px;">${icon}</div>
+                <strong style="font-size:1rem; font-family:var(--font-head);">${val}</strong>
+                <div style="font-size:0.68rem; color:var(--text-light); text-transform:uppercase; letter-spacing:0.05em; font-weight:700;">${label}</div>
+              </div>`).join('')}
+          </div>
+
+          <div style="border-top:1px solid var(--border); padding-top:20px; margin-bottom:20px;">
+            <h3 style="font-size:0.8rem; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:var(--ocean-teal); margin-bottom:14px;">
+              👤 Pejabat
+            </h3>
+            ${Object.entries({Lurah: data.pejabat.lurah, Sekretaris: data.pejabat.sekretaris}).map(([k, v]) =>
+              v && v !== '-' ? `<div class="kel-contact-item"><div><strong>${k}</strong>${v}</div></div>` : ''
+            ).join('')}
+          </div>
+
+          <div style="border-top:1px solid var(--border); padding-top:20px;">
+            <h3 style="font-size:0.8rem; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:var(--ocean-teal); margin-bottom:14px;">
+              📞 Kontak
+            </h3>
+            <div class="kel-contact-item"><div><strong>Telepon</strong>${data.kontak.telepon}</div></div>
+            <div class="kel-contact-item"><div><strong>Email</strong>${data.kontak.email}</div></div>
+            <div class="kel-contact-item"><div><strong>Jam Layanan</strong>${data.kontak.jam_buka}</div></div>
+            ${data.kontak.alamat ? `<div class="kel-contact-item"><div><strong>Alamat</strong>${data.kontak.alamat}</div></div>` : ''}
+          </div>
+        </div>
+
+        <!-- MAIN -->
+        <div>
+          <div class="section-label">Sekilas</div>
+          <h2 style="font-size:1.4rem; margin-bottom:16px;">Profil Kelurahan</h2>
+          <p style="font-size:0.95rem; line-height:1.8; color:var(--text-mid); margin-bottom:32px;">${data.profil}</p>
+
+          ${data.fasilitas ? `
+            <div style="margin-bottom:32px;">
+              <h3 style="font-size:1rem; font-family:var(--font-body); font-weight:700; margin-bottom:16px;">🏗 Fasilitas Umum</h3>
+              <div style="display:flex; flex-wrap:wrap; gap:8px;">
+                ${data.fasilitas.map(f => `<span class="badge badge-teal" style="font-size:0.8rem; padding:6px 14px; border-radius:8px;">${f}</span>`).join('')}
+              </div>
+            </div>` : ''}
+
+          ${data.potensi ? `
+            <div style="margin-bottom:32px;">
+              <h3 style="font-size:1rem; font-family:var(--font-body); font-weight:700; margin-bottom:16px;">🌿 Potensi Daerah</h3>
+              <div style="display:flex; flex-wrap:wrap; gap:8px;">
+                ${data.potensi.map(p => `<span class="badge badge-coral" style="font-size:0.8rem; padding:6px 14px; border-radius:8px;">${p}</span>`).join('')}
+              </div>
+            </div>` : ''}
+
+          ${data.batas_wilayah ? `
+            <div style="background:var(--sky); border-radius:var(--radius-md); padding:24px; border:1.5px solid var(--border);">
+              <h3 style="font-size:0.9rem; font-family:var(--font-body); font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:var(--ocean-teal); margin-bottom:16px;">
+                🗺 Batas Wilayah
+              </h3>
+              <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:12px;">
+                ${Object.entries(data.batas_wilayah).map(([dir, val]) => `
+                  <div style="background:var(--white); border-radius:8px; padding:12px 16px;">
+                    <strong style="font-size:0.72rem; text-transform:uppercase; letter-spacing:0.05em; color:var(--text-light); display:block; margin-bottom:4px;">${dir.charAt(0).toUpperCase()+dir.slice(1)}</strong>
+                    <span style="font-size:0.88rem; color:var(--text-dark); font-weight:600;">${val}</span>
+                  </div>`).join('')}
+              </div>
+            </div>` : ''}
+
+          <div style="margin-top:32px;">
+            <a href="kelurahan.html" class="btn btn-ghost">← Kembali ke Daftar Kelurahan</a>
+          </div>
+        </div>
+      </div>
+    </div>`;
+}
+</script>
+</body>
+</html>
