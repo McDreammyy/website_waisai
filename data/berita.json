@@ -18,22 +18,22 @@
     "kategori": "Kesehatan",
     "ringkasan": "Badminton bersama tim meningkatkan bonding dan kesehatan anggota",
     "foto": [
-      ""
+      "images/cover berita/3.makrabcuy.jpeg"
     ],
     "konten": ""
   },
 
   {
     "id": "berita-003",
-    "judul": "Badminton Internal Sorai Waisai",
+    "judul": "WaiRun (Waisai Run)",
     "tanggal": "2026-05-15",
     "kategori": "Kesehatan",
-    "ringkasan": "Badminton bersama tim meningkatkan bonding dan kesehatan anggota",
+    "ringkasan": "Lari bersama tim meningkatkan bonding dan kesehatan anggota",
     "foto": [
-      ""
+      "images/cover berita/2.waiRun.jpeg"
     ],
     "konten": ""
-  },
+  }
 
 
 

@@ -137,6 +137,25 @@
           </div>
         </div>
 
+        <!-- ✅ REVISI: Kartu Instagram -->
+        <div class="kontak-info-card">
+          <div class="kontak-info-icon" style="background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </div>
+          <div class="kontak-info-body">
+            <strong>Instagram</strong>
+            <p>
+              <a href="https://www.instagram.com/sorai.waisai?igsh=MWQ2cDFseXBkbjhreQ==" target="_blank" rel="noopener noreferrer" style="color:var(--ocean-teal);">
+                @sorai.waisai
+              </a>
+            </p>
+          </div>
+        </div>
+
         <div class="kontak-info-card">
           <div class="kontak-info-icon">🕐</div>
           <div class="kontak-info-body">
@@ -149,14 +168,10 @@
 
         <!-- Kantor Kelurahan -->
         <div style="margin-top:28px; background:var(--sand); border-radius:var(--radius-md); padding:20px; border:1.5px solid var(--sand-dark);">
-
           <h4 style="font-size:0.85rem; font-family:var(--font-body); font-weight:800; text-transform:uppercase; letter-spacing:0.07em; color:var(--ocean-teal); margin-bottom:14px;">
             🏘 Kantor Kelurahan
           </h4>
-
-          <div id="kelurahan-list" style="display:flex; flex-direction:column; gap:8px;">
-
-          </div>
+          <div id="kelurahan-list" style="display:flex; flex-direction:column; gap:8px;"></div>
         </div>
       </div>
     </div>
@@ -195,6 +210,15 @@
         <a href="#">📍 Waisai, Raja Ampat</a>
         <a href="tel:+62951">📞 (0951) 21000</a>
         <a href="mailto:info@waisai.go.id">✉ info@waisai.go.id</a>
+        <!-- ✅ REVISI: Tambah link Instagram -->
+        <a href="https://www.instagram.com/sorai.waisai?igsh=MWQ2cDFseXBkbjhreQ==" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:7px;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          sorai.waisai
+        </a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -207,7 +231,6 @@
 <script>
 document.getElementById('kontakForm').addEventListener('submit', function(e) {
   e.preventDefault();
-  // Simulate form submission (in production, send to backend / email service)
   const btn = this.querySelector('button[type=submit]');
   btn.textContent = '⏳ Mengirim...';
   btn.disabled = true;
